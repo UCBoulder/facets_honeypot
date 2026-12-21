@@ -6,4 +6,6 @@ facets_honeypot:
   js:
     js/facets_honeypot.js: {}
   dependencies:
+    - core/drupal
     - core/jquery
+    - core/once
